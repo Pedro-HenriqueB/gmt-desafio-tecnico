@@ -221,6 +221,15 @@ Run it with:
 node src/test-validation.js
 ```
 
+Also a standalone create-payment test file:
+
+`src/test-create-payment.js`
+
+Run it with:
+
+```bash
+node src/test-create-payment.js
+```
 This script checks the payment schema using a sample payment payload and reports whether validation succeeds.
 
 ### Automated Testing
